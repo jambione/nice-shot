@@ -1,0 +1,30 @@
+
+=== SELF PLAY (300 matches per row; shots = total shots by both players) ===
+
+-- original (1 shot, right/no only)
+Easy vs Easy: avg 19.1 shots (p90 30, max 63) = 19.1 turns | right 30% | worst drought 19 shots
+Medium vs Medium: avg 21.2 shots (p90 33, max 51) = 21.2 turns | right 28% | worst drought 18 shots
+Hard vs Hard: avg 21.1 shots (p90 32, max 66) = 21.1 turns | right 28% | worst drought 20 shots
+Hard vs Easy: avg 20.2 shots (p90 31, max 51) = 20.2 turns | right 29% | worst drought 17 shots
+Hard beats Easy 58% of matches
+
+-- position feedback (1 shot)
+Easy vs Easy: avg 14.0 shots (p90 19, max 26) = 14.0 turns | right 43% | worst drought 10 shots
+Medium vs Medium: avg 14.6 shots (p90 19, max 26) = 14.6 turns | right 41% | worst drought 8 shots
+Hard vs Hard: avg 14.7 shots (p90 20, max 28) = 14.7 turns | right 41% | worst drought 8 shots
+Hard vs Easy: avg 14.5 shots (p90 19, max 24) = 14.5 turns | right 42% | worst drought 7 shots
+Hard beats Easy 59% of matches
+
+-- position + 2 shots/turn
+Easy vs Easy: avg 13.9 shots (p90 19, max 24) = 6.9 turns | right 43% | worst drought 8 shots
+Medium vs Medium: avg 15.1 shots (p90 20, max 28) = 7.6 turns | right 39% | worst drought 10 shots
+Hard vs Hard: avg 14.5 shots (p90 20, max 28) = 7.3 turns | right 40% | worst drought 11 shots
+Hard vs Easy: avg 14.5 shots (p90 20, max 25) = 7.2 turns | right 41% | worst drought 9 shots
+Hard beats Easy 57% of matches
+
+-- position + 2 shots + sonar
+Easy vs Easy: avg 13.8 shots (p90 19, max 27) = 6.9 turns | right 43% | worst drought 8 shots
+Medium vs Medium: avg 15.0 shots (p90 20, max 29) = 7.5 turns | right 40% | worst drought 10 shots
+Hard vs Hard: avg 14.4 shots (p90 19, max 25) = 7.2 turns | right 41% | worst drought 9 shots
+Hard vs Easy: avg 14.4 shots (p90 19, max 26) = 7.2 turns | right 41% | worst drought 9 shots
+Hard beats Easy 59% of matches

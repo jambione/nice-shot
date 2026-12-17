@@ -1,0 +1,51 @@
+name: NiceShot
+
+options:
+  bundleIdPrefix: com.jambione
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: D5K4MV7298
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  NiceShot:
+    type: application
+    platform: iOS
+    sources:
+      - path: NiceShot
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jambione.niceshot
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Nice Shot
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+  NiceShotTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: NiceShotTests
+    dependencies:
+      - target: NiceShot
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.jambione.niceshot.tests
+
+schemes:
+  NiceShot:
+    build:
+      targets:
+        NiceShot: all
+    test:
+      targets:
+        - NiceShotTests

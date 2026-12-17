@@ -1,0 +1,8 @@
+
+=== SELF PLAY (1000 matches each) ===
+Easy vs Easy: avg 20.4 turns (median 18, p90 32, max 85) | P0 wins 52% | correct 28% wrong 72% lost 0% | worst drought 35 | unfinished 0
+Medium vs Medium: avg 22.1 turns (median 20, p90 37, max 91) | P0 wins 48% | correct 26% wrong 74% lost 0% | worst drought 40 | unfinished 0
+Hard vs Hard: avg 24.1 turns (median 22, p90 39, max 90) | P0 wins 51% | correct 24% wrong 76% lost 0% | worst drought 38 | unfinished 0
+Hard vs Easy: avg 22.1 turns (median 20, p90 35, max 74) | P0 wins 56% | correct 26% wrong 74% lost 0% | worst drought 31 | unfinished 0
+Medium vs Hard: avg 23.0 turns (median 21, p90 37, max 79) | P0 wins 47% | correct 25% wrong 75% lost 0% | worst drought 35 | unfinished 0
+Obstacles change where an aimed shot lands 38% of the time (random 2-4 pieces)
